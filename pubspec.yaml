@@ -1,0 +1,46 @@
+name: alnaqeb
+description: منصة النقيب - منصة مجانية لتعليم اللغة العربية
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^14.6.2
+  youtube_player_iframe: ^5.2.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: ThmanyahSans
+      fonts:
+        - asset: assets/fonts/thmanyahsans-Light.otf
+          weight: 300
+        - asset: assets/fonts/thmanyahsans-Bold.otf
+          weight: 700
+    - family: ThmanyahSerifDisplay
+      fonts:
+        - asset: assets/fonts/thmanyahserifdisplay-Light.otf
+          weight: 300
+        - asset: assets/fonts/thmanyahserifdisplay-Regular.otf
+          weight: 400
+        - asset: assets/fonts/thmanyahserifdisplay-Medium.otf
+          weight: 500
+        - asset: assets/fonts/thmanyahserifdisplay-Bold.otf
+          weight: 700
+        - asset: assets/fonts/thmanyahserifdisplay-Black.otf
+          weight: 900
+    - family: ThmanyahSerifText
+      fonts:
+        - asset: assets/fonts/thmanyahseriftext-Light.otf
+          weight: 300
+        - asset: assets/fonts/thmanyahseriftext-Regular.otf
+          weight: 400
+        - asset: assets/fonts/thmanyahseriftext-Medium.otf
+          weight: 500
+        - asset: assets/fonts/thmanyahseriftext-Bold.otf
+          weight: 700
+        - asset: assets/fonts/thmanyahseriftext-Black.otf
+          weight: 900
